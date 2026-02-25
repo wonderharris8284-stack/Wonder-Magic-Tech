@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Booking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="logo">EliteBooking</div>
+    <div class="nav-links">
+      <a href="#pricing">Pricing</a>
+      <a href="#login">Log In</a>
+      <button onclick="notify('Demo request received!')">GET DEMO</button>
+      <button onclick="notify('Free trial started!')">Start Free Trial</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Online Booking System</h1>
+    <p>Book more clients fast. Let clients book instantly — no logins or app downloads required. Seamless for them, more confirmed bookings for you.</p>
+    <button onclick="notify('Free trial started!')">Get Started for Free</button>
+    <p class="small-text">No credit card required.</p>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat-card">
+      <h2>75%+</h2>
+      <p>Businesses reach 75%+ average rebooking rates</p>
+    </div>
+    <div class="stat-card">
+      <h2>26%+</h2>
+      <p>Businesses see 26%+ average revenue growth in one year</p>
+    </div>
+    <div class="stat-card">
+      <h2>22%</h2>
+      <p>Businesses see a 22% average booking increase in one year</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <h2>How It Helps Businesses Book More Clients</h2>
+    <div class="service-card">Easy Online Client Booking</div>
+    <div class="service-card">Online Booking Controls</div>
+    <div class="service-card">Business Profile Booking Integration</div>
+    <div class="service-card">Online Booking Protection</div>
+    <div class="service-card">Booking Website Builder</div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial-card">
+      <p>“I would’ve actually lost clients if I stayed on my old booking system...”</p>
+      <h4>Amanda Bairos, AB Aesthetics</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>“EliteBooking" has opened up so many opportunities to grow my business...”</p>
+      <h4>Ellishea Leal, E Aesthetics</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>“From streamlining scheduling and reducing no-shows to providing invaluable insights...”</p>
+      <h4>Jessica Fitzgerald, Pretty Classy Beauty</h4>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>Sign Up or Contact Us</h2>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="text" name="phone" placeholder="Your Phone Number" required>
+      <textarea name="message" placeholder="Message / Request" required></textarea>
+      <button type="submit">Send Request</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Elite Booking. All rights reserved.</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+  </footer>
+
+  <!-- NOTIFICATION CONTAINER -->
+  <div id="notification-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
